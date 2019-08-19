@@ -1,11 +1,12 @@
-###  enter bill items
+###  Enter bill items
 A bill object will be created, which will be a collection of bill items.
 Each bill item will hold a description, value and list to be populated with associated attendees
 
-### add attendees
+### Add attendees
 A collection of Attendee objects will be created from user input. It will contain the user name and price that they owe.
 
-### assign attendees to bill items, multiple attendees can be added to each bill item
+### Assign attendees to bill items
+* multiple attendees can be added to each bill item
 Against each bill item there will be a list of possible attendees, which can be selected to denote that they are responsible for that bill item.
 
 ### On completing the process, a calculation will split the bill correctly between the attendees

@@ -1,2 +1,1 @@
-User Specification
-Software Specification
+Welcome to the Bill Splitter Wiki, please see available pages in the toolbar
